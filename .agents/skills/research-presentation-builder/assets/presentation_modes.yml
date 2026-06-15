@@ -1,0 +1,22 @@
+modes:
+  working_paper:
+    description: Convert a working paper into a research presentation for group meetings or seminars.
+  conference_talk:
+    description: Create a concise academic conference presentation with a focused research narrative.
+  thesis_proposal:
+    description: Create a proposal defense presentation emphasizing research gap, questions, theory, data, method, and plan.
+  thesis_defense:
+    description: Create a thesis defense presentation emphasizing research design, findings, contributions, limitations, and Q&A backup slides.
+  empirical_results:
+    description: Convert regression and quantitative results into presentation-ready slides.
+  literature_review:
+    description: Convert literature notes into a synthesized literature review presentation.
+  engineering_validation:
+    description: Convert engineering validation records into a technical presentation.
+  customer_technical_update:
+    description: Create a concise customer-facing technical update with status, issues, risks, and next actions.
+  group_meeting:
+    description: Create a research progress update for academic or project group meetings.
+  executive_summary:
+    description: Create a short high-level summary for non-technical stakeholders.
+

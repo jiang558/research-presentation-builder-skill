@@ -1,0 +1,14 @@
+[project]
+name = "research-presentation-builder-skill"
+version = "0.1.0"
+description = "Agent Skill for converting research and technical materials into presentation plans."
+readme = "README_EN.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

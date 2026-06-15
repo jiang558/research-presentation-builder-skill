@@ -1,0 +1,5 @@
+interface:
+  display_name: "Research Presentation Builder"
+  short_description: "Plan research decks from dense materials"
+  default_prompt: "Use $research-presentation-builder to turn my research material into a slide-by-slide plan with speaker notes, timing, visuals, and integrity warnings."
+
